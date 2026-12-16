@@ -1,0 +1,17 @@
+﻿# Backup files
+*_before_*.html
+*_before_*.css
+*_before_*.js
+
+# Dependencies and build files
+node_modules/
+dist/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
